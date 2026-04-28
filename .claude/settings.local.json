@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/app.py)",
+      "Bash(python3 -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/agent.py)",
+      "Bash(python3 -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/scheduler.py)",
+      "Bash(python3 -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/styles.py)",
+      "Bash(/c/Users/Admin/Music/PROJECT/labops-ai-command-center/venv/Scripts/python.exe -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/app.py)",
+      "Bash(/c/Users/Admin/Music/PROJECT/labops-ai-command-center/venv/Scripts/python.exe -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/agent.py)",
+      "Bash(/c/Users/Admin/Music/PROJECT/labops-ai-command-center/venv/Scripts/python.exe -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/scheduler.py)",
+      "Bash(/c/Users/Admin/Music/PROJECT/labops-ai-command-center/venv/Scripts/python.exe -m py_compile /c/Users/Admin/Music/PROJECT/labops-ai-command-center/styles.py)"
+    ]
+  }
+}
